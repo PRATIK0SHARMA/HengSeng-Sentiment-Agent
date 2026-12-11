@@ -1,0 +1,11 @@
+exchange,ticker,company,currency,timezone,yfinance_symbol,search_terms
+HKEX,0700,Tencent Holdings,HKD,Asia/Hong_Kong,0700.HK,Tencent;0700;0700.HK
+HKEX,9988,Alibaba Group,HKD,Asia/Hong_Kong,9988.HK,Alibaba;9988;9988.HK
+HKEX,0005,HSBC Holdings,HKD,Asia/Hong_Kong,0005.HK,HSBC;0005;0005.HK
+HKEX,1299,AIA Group,HKD,Asia/Hong_Kong,1299.HK,AIA;1299;1299.HK
+HKEX,3690,Meituan,HKD,Asia/Hong_Kong,3690.HK,Meituan;3690;3690.HK
+KRX,005930,Samsung Electronics,KRW,Asia/Seoul,005930.KS,Samsung;005930;005930.KS
+KRX,000660,SK Hynix,KRW,Asia/Seoul,000660.KS,SK Hynix;000660;000660.KS
+KRX,035420,NAVER Corporation,KRW,Asia/Seoul,035420.KS,NAVER;035420;035420.KS
+KRX,005380,Hyundai Motor,KRW,Asia/Seoul,005380.KS,Hyundai;005380;005380.KS
+KRX,035720,Kakao Corporation,KRW,Asia/Seoul,035720.KS,Kakao;035720;035720.KS

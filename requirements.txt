@@ -1,0 +1,10 @@
+apify-client
+exa-py
+python-dotenv
+pandas
+numpy
+yfinance
+scikit-learn
+matplotlib
+plotly
+streamlit

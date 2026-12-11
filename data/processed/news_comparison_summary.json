@@ -1,0 +1,192 @@
+[
+  {
+    "ticker": "0005",
+    "company": "HSBC Holdings",
+    "article_count": 9,
+    "full_article": {
+      "positive": 0,
+      "neutral": 9,
+      "negative": 0,
+      "sentiment_score": 0.0
+    },
+    "headline": {
+      "positive": 1,
+      "neutral": 8,
+      "negative": 0,
+      "sentiment_score": 0.1111
+    },
+    "matching_predictions": 8,
+    "agreement_rate": 0.8889
+  },
+  {
+    "ticker": "000660",
+    "company": "SK Hynix",
+    "article_count": 8,
+    "full_article": {
+      "positive": 0,
+      "neutral": 8,
+      "negative": 0,
+      "sentiment_score": 0.0
+    },
+    "headline": {
+      "positive": 1,
+      "neutral": 7,
+      "negative": 0,
+      "sentiment_score": 0.125
+    },
+    "matching_predictions": 7,
+    "agreement_rate": 0.875
+  },
+  {
+    "ticker": "005380",
+    "company": "Hyundai Motor",
+    "article_count": 8,
+    "full_article": {
+      "positive": 0,
+      "neutral": 8,
+      "negative": 0,
+      "sentiment_score": 0.0
+    },
+    "headline": {
+      "positive": 2,
+      "neutral": 6,
+      "negative": 0,
+      "sentiment_score": 0.25
+    },
+    "matching_predictions": 6,
+    "agreement_rate": 0.75
+  },
+  {
+    "ticker": "005930",
+    "company": "Samsung Electronics",
+    "article_count": 10,
+    "full_article": {
+      "positive": 0,
+      "neutral": 10,
+      "negative": 0,
+      "sentiment_score": 0.0
+    },
+    "headline": {
+      "positive": 0,
+      "neutral": 10,
+      "negative": 0,
+      "sentiment_score": 0.0
+    },
+    "matching_predictions": 10,
+    "agreement_rate": 1.0
+  },
+  {
+    "ticker": "035420",
+    "company": "NAVER Corporation",
+    "article_count": 6,
+    "full_article": {
+      "positive": 0,
+      "neutral": 6,
+      "negative": 0,
+      "sentiment_score": 0.0
+    },
+    "headline": {
+      "positive": 0,
+      "neutral": 5,
+      "negative": 1,
+      "sentiment_score": -0.1667
+    },
+    "matching_predictions": 5,
+    "agreement_rate": 0.8333
+  },
+  {
+    "ticker": "035720",
+    "company": "Kakao Corporation",
+    "article_count": 9,
+    "full_article": {
+      "positive": 1,
+      "neutral": 8,
+      "negative": 0,
+      "sentiment_score": 0.1111
+    },
+    "headline": {
+      "positive": 0,
+      "neutral": 8,
+      "negative": 1,
+      "sentiment_score": -0.1111
+    },
+    "matching_predictions": 7,
+    "agreement_rate": 0.7778
+  },
+  {
+    "ticker": "0700",
+    "company": "Tencent Holdings",
+    "article_count": 6,
+    "full_article": {
+      "positive": 0,
+      "neutral": 6,
+      "negative": 0,
+      "sentiment_score": 0.0
+    },
+    "headline": {
+      "positive": 0,
+      "neutral": 6,
+      "negative": 0,
+      "sentiment_score": 0.0
+    },
+    "matching_predictions": 6,
+    "agreement_rate": 1.0
+  },
+  {
+    "ticker": "1299",
+    "company": "AIA Group",
+    "article_count": 4,
+    "full_article": {
+      "positive": 1,
+      "neutral": 3,
+      "negative": 0,
+      "sentiment_score": 0.25
+    },
+    "headline": {
+      "positive": 0,
+      "neutral": 4,
+      "negative": 0,
+      "sentiment_score": 0.0
+    },
+    "matching_predictions": 3,
+    "agreement_rate": 0.75
+  },
+  {
+    "ticker": "3690",
+    "company": "Meituan",
+    "article_count": 10,
+    "full_article": {
+      "positive": 0,
+      "neutral": 10,
+      "negative": 0,
+      "sentiment_score": 0.0
+    },
+    "headline": {
+      "positive": 2,
+      "neutral": 8,
+      "negative": 0,
+      "sentiment_score": 0.2
+    },
+    "matching_predictions": 8,
+    "agreement_rate": 0.8
+  },
+  {
+    "ticker": "9988",
+    "company": "Alibaba Group",
+    "article_count": 5,
+    "full_article": {
+      "positive": 1,
+      "neutral": 4,
+      "negative": 0,
+      "sentiment_score": 0.2
+    },
+    "headline": {
+      "positive": 1,
+      "neutral": 4,
+      "negative": 0,
+      "sentiment_score": 0.2
+    },
+    "matching_predictions": 3,
+    "agreement_rate": 0.6
+  }
+]

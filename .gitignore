@@ -1,0 +1,41 @@
+
+# Python environments
+TRADE/
+NLP/
+.TRADE/
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# API credentials and secrets
+.env
+.streamlit/secrets.toml
+
+# Downloaded models
+models/
+
+# Raw data: exclude everything except dashboard price history
+data/raw/*
+!data/raw/prices/
+data/raw/prices/*
+!data/raw/prices/all_prices.csv
+
+# Processed data: include only dashboard-required files
+data/processed/*
+!data/processed/sentiment_ticker_summary.csv
+!data/processed/sentiment_source_summary.csv
+!data/processed/prediction_features.csv
+!data/processed/walk_forward_predictions.csv
+!data/processed/news_comparison_summary.json
+!data/processed/walk_forward_metrics.json
+
+# Local reports and logs
+reports/
+logs/
+
+# Editor files
+.vscode/

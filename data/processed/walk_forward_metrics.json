@@ -1,0 +1,15 @@
+{
+    "observations": 39,
+    "walk_forward_predictions": 15,
+    "test_dates": [
+        "2026-12-04",
+        "2026-12-07"
+    ],
+    "model_return_mae_percentage_points": 2.878606664326313,
+    "model_return_rmse_percentage_points": 3.187007987845561,
+    "baseline_return_mae_percentage_points": 1.5382070807420198,
+    "baseline_return_rmse_percentage_points": 1.8028351714642212,
+    "model_price_mape_percent": 2.850222839568286,
+    "baseline_price_mape_percent": 1.5144538848812223,
+    "model_direction_accuracy": 0.06666666666666667
+}
